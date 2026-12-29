@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 a=float(input("entrer un nombre"))
 if a%2==0 :
     print(" a est pair ")
@@ -21,3 +22,8 @@ if N <0 and N > 20 :
         print("le nombre est hors intervelle ")
 
 
+=======
+print(type(12))
+print(type("12"))
+print(type(12.5))
+>>>>>>> 86c224b4fe30e611c9114aa8505265eb9e922137
